@@ -48,7 +48,7 @@ A React-based dashboard for monitoring YaYa Wallet transactions with pagination,
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd yaya-wallet
+   cd yaya_wallet
    ```
 
 2. **Install dependencies**
